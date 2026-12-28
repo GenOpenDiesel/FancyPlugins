@@ -17,7 +17,9 @@ allprojects {
         maven(url = "https://maven.fancyspaces.net/fancyinnovations/snapshots")
         maven(url = "https://maven.fancyspaces.net/origami/releases")
         maven(url = "https://repo.fancyinnovations.com/releases")
-        maven(url = "https://repo.fancyinnovations.com/snapshots")
+        maven(url = "https://repo.fancyinnovations.com/snapshots") {
+            content { includeGroupByRegex("(de\\.oliver|com\\.fancyinnovations).*") }
+        }
 
         maven(url = "https://repo.lushplugins.org/releases")
         maven(url = "https://repo.papermc.io/repository/maven-public/")

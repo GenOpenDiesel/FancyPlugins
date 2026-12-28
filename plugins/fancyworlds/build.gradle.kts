@@ -21,7 +21,9 @@ allprojects {
         maven("https://s01.oss.sonatype.org/content/repositories/snapshots/")
 
         maven(url = "https://maven.fancyspaces.net/fancyinnovations/releases")
-        maven(url = "https://repo.fancyinnovations.com/snapshots")
+        maven(url = "https://repo.fancyinnovations.com/snapshots") {
+            content { includeGroupByRegex("(de\\.oliver|com\\.fancyinnovations).*") }
+        }
         maven(url = "https://repo.fancyinnovations.com/releases")
         maven(url = "https://repo.lushplugins.org/releases")
         maven(url = "https://repo.viaversion.com/")
